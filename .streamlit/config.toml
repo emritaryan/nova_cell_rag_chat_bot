@@ -1,0 +1,6 @@
+[server]
+# Local only. Change to "0.0.0.0" to let other machines on the network use the app.
+address = "localhost"
+
+[browser]
+gatherUsageStats = false

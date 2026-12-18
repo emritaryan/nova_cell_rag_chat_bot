@@ -1,0 +1,12 @@
+langchain-core>=0.3.60
+langchain-chroma>=0.2.4
+langchain-huggingface>=0.2
+langchain-groq>=0.3.2
+langchain-text-splitters>=0.3.8
+chromadb>=1.0
+numpy>=2.1
+sentence-transformers>=4.0
+torch>=2.6
+pypdf>=5.0
+streamlit>=1.40
+python-dotenv>=1.0

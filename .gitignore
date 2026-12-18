@@ -1,0 +1,17 @@
+# Secrets
+.env
+GROQ_API_KEY.txt
+
+# Generated
+.venv/
+chroma_store/
+logs/
+__pycache__/
+*.pyc
+
+# Local working files, not part of the project
+.claude/
+/PRD.md
+/PROBLEM_STATEMENT.txt
+prd_exercise/
+prd_exercise.zip
